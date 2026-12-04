@@ -60,7 +60,7 @@ Whether it's turning an ambiguous business requirement into a working architectu
 ## 🎓 Education & Certifications
 
 <!-- Fill in your actual degree(s) here -->
-- 🎓 *[Your degree, institution — add here]*
+- 🎓 *B.Tech BPUT*
 
 <!-- Only list certifications you currently hold -->
 - *Togaf*
