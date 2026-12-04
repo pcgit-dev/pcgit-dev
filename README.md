@@ -74,7 +74,7 @@ I'm open to:
 - 🎤 Conversations on agentic system design, MCP, and AI governance in regulated industries
 - 🤝 Cross-functional AI strategy and technical leadership opportunities
 
-📧 **Email**: prch1309@gmail.com
+📧 **Email**: prakash.chandra.mailbox@gmail.com
 🔗 [**LinkedIn**](https://linkedin.com/in/prakash-ch-ai)
 🔗 **GitHub**: [pcgit-dev](https://github.com/pcgit-dev) *(you're already here!)*
 
