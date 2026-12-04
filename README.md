@@ -63,7 +63,7 @@ Whether it's turning an ambiguous business requirement into a working architectu
 - 🎓 *[Your degree, institution — add here]*
 
 <!-- Only list certifications you currently hold -->
-- *[Add any certifications you actually hold — e.g. once earned, AWS Certified Generative AI Developer – Professional]*
+- *Togaf*
 
 ---
 
